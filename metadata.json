@@ -1,0 +1,6 @@
+{
+  "name": "Flora AI — 3D Bio-Telemetry Co-Pilot",
+  "description": "Predictive health and early-warning bio-telemetry engine with interactive 3D Bio-Core visualization, real-time risk scoring, What-If sensitivity lab, ESP32 JSON ingestion, longitudinal baseline history, and adaptive protocol scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

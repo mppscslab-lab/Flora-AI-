@@ -1,0 +1,1134 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora AI — Predictive Health &amp; Early-Warning Co-Pilot</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e8631b03b9f37566===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#006780',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#76DCFF',
+        'light-on-secondary-container': '#006077',
+        'light-tertiary': '#824500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A65900',
+        'light-on-tertiary-container': '#FFEDE1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#191B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E7E7F3',
+        'light-surface-container-highest': '#E1E2ED',
+        'light-on-surface': '#191B23',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#6CD3F7',
+        'dark-on-secondary': '#003543',
+        'dark-secondary-container': '#269DBE',
+        'dark-on-secondary-container': '#001F29',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#A65900',
+        'dark-on-tertiary-container': '#FFEDE1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E1E2ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#191B23',
+        'dark-surface-container': '#1D1F27',
+        'dark-surface-container-high': '#282A32',
+        'dark-surface-container-highest': '#32343D',
+        'dark-on-surface': '#E1E2ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E1E2ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Ubuntu Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'telemetry-pulse': '360ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'telemetry-pulse': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'telemetry-pulse': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .spatial-stage {
+      perspective: 1100px;
+    }
+    .spatial-card {
+      transform-style: preserve-3d;
+      transition: transform 180ms ease-out, border-color 180ms ease-out;
+    }
+    .spatial-card-inner {
+      transform: translateZ(14px);
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased selection:bg-light-primary dark:selection:bg-dark-primary selection:text-light-on-primary dark:selection:text-dark-on-primary">
+
+  <div class="min-h-screen flex flex-col max-w-[1440px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg gap-gutter-lg">
+
+    <!-- Top Telemetry Header -->
+    <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-11 h-11 rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-headline-lg">neurology</span>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <h1 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Flora AI</h1>
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container dark:bg-dark-surface-container-highest text-light-on-primary-container dark:text-dark-primary border border-light-outline-variant dark:border-dark-primary font-label text-label-sm">
+              <span data-design-text-token="label-sm">Techkriti 2027 Co-Pilot</span>
+            </span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Predictive Health &amp; Early-Warning Telemetry Engine
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-tertiary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">info</span>
+          <span data-design-text-token="label-sm">Early-warning estimate, not a medical diagnosis</span>
+        </span>
+        <button id="btn-save-snapshot" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-light-primary dark:hover:border-dark-primary active:scale-95">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">bookmark_add</span>
+          <span data-design-text-token="label-lg">Save Snapshot</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main 12-Column Spatial Cockpit -->
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- LEFT RAIL (4 cols): Manual Input, Presets, Raw Report Paste, Hardware JSON Bridge -->
+      <aside class="lg:col-span-4 flex flex-col gap-gutter-md">
+
+        <!-- Demo Presets Card -->
+        <section class="flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Quick Demo Scenarios</h2>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">1-Tap Load</span>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" data-preset="normal" class="preset-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary">
+              <span data-design-text-token="label-sm">Baseline</span>
+            </button>
+            <button type="button" data-preset="fever" class="preset-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-error border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change hover:border-light-error dark:hover:border-dark-error">
+              <span data-design-text-token="label-sm">Early Fever</span>
+            </button>
+            <button type="button" data-preset="burnout" class="preset-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-tertiary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change hover:border-light-tertiary dark:hover:border-dark-tertiary">
+              <span data-design-text-token="label-sm">High Stress</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Manual Vitals & Paste Report Card -->
+        <section class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Vital Signals Input</h2>
+            <span class="material-symbols-outlined text-light-primary dark:text-dark-primary text-body-lg" aria-hidden="true">monitor_heart</span>
+          </div>
+
+          <!-- Raw Report Paste Box -->
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Paste Raw Report (Optional)</span>
+            <div class="flex gap-gutter-xs">
+              <input id="raw-report-input" type="text" placeholder="HR: 98, SpO2: 94, Temp: 38.2, BP: 138/88, Sleep: 4.5h" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+              <button id="btn-parse-raw" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-highest dark:bg-dark-surface-container-highest text-light-on-surface dark:text-dark-secondary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm shrink-0 hover:border-light-secondary dark:hover:border-dark-secondary">
+                <span data-design-text-token="label-sm">Parse</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- Structured Inputs Grid -->
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">HR (bpm)</span>
+              <input id="in-hr" type="number" value="72" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">SpO2 (%)</span>
+              <input id="in-spo2" type="number" value="98" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Temp (°C)</span>
+              <input id="in-temp" type="number" step="0.1" value="36.7" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">BP (mmHg)</span>
+              <input id="in-bp" type="text" value="118/76" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Sleep (hrs)</span>
+              <input id="in-sleep" type="number" step="0.5" value="7.5" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Glucose (mg/dL)</span>
+              <input id="in-glucose" type="number" value="88" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md tabular-nums focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+            </label>
+          </div>
+
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Symptoms</span>
+            <input id="in-symptoms" type="text" value="none" placeholder="headache, chills, fatigue" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-body text-body-md placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary focus:outline-none">
+          </label>
+
+          <button id="btn-analyze" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-lg">Analyze Vitals</span>
+          </button>
+        </section>
+
+        <!-- Hardware JSON Bridge Card -->
+        <section class="flex flex-col gap-gutter-sm p-gutter-md rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-light-secondary dark:text-dark-secondary text-body-lg" aria-hidden="true">memory</span>
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">ESP32 Hardware Bridge</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="label-sm">JSON Ready</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Paste 1-line sensor packet to simulate live hardware stream.
+          </p>
+          <textarea id="hw-json-input" rows="2" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest text-light-secondary dark:text-dark-secondary border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md focus:border-light-secondary dark:focus:border-dark-secondary focus-visible:ring-2 focus-visible:ring-light-secondary dark:focus-visible:ring-dark-secondary focus:outline-none">{&#34;hr&#34;: 98, &#34;spo2&#34;: 94, &#34;temp&#34;: 38.2, &#34;motion&#34;: 3}</textarea>
+          <button id="btn-ingest-json" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-secondary border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:border-light-secondary dark:hover:border-dark-secondary">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">sensors</span>
+            <span data-design-text-token="label-lg">Ingest Hardware JSON</span>
+          </button>
+        </section>
+
+      </aside>
+
+      <!-- RIGHT COCKPIT (8 cols): 3D Bio-Core + 4 Risk Scores + What-If Lab -->
+      <section class="lg:col-span-8 flex flex-col gap-gutter-lg">
+
+        <!-- 3D Spatial Bio-Core Hero Telemetry Stage -->
+        <div class="relative rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg overflow-hidden">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center">
+            <!-- Interactive 3D Canvas -->
+            <div class="md:col-span-6 relative flex flex-col items-center justify-center min-h-[260px] rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+              <canvas id="bio-3d-canvas" width="420" height="260" class="w-full h-[260px] cursor-grab active:cursor-grabbing"></canvas>
+              <div class="absolute top-3 left-3 flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="material-symbols-outlined text-body-md text-light-primary dark:text-dark-primary" aria-hidden="true">3d_rotation</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Drag to Orbit 3D Core</span>
+              </div>
+              <button id="btn-reset-orbit" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Reset 3D view" class="absolute top-3 right-3 inline-flex items-center justify-center w-8 h-8 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary">
+                <span class="material-symbols-outlined text-body-md">center_focus_strong</span>
+              </button>
+            </div>
+
+            <!-- Composite Telemetry Summary -->
+            <div class="md:col-span-6 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">COMPOSITE EARLY-WARNING INDEX</span>
+                <span id="overall-status-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-primary font-label text-label-sm" data-design-text-token="label-sm">Optimal Baseline</span>
+              </div>
+
+              <div class="flex items-center gap-gutter-sm">
+                <span id="overall-score" class="font-display text-display-lg tabular-nums text-light-primary dark:text-dark-primary" data-design-text-token="display-lg">14</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-md">/ 100 Peak Strain</span>
+              </div>
+
+              <p id="overall-summary" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                All non-invasive vitals sit within your rolling baseline. 3D Bio-Core resonance is stable.
+              </p>
+
+              <!-- Live Telemetry Pill Strip -->
+              <div class="grid grid-cols-3 gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">HR / SpO2</span>
+                  <span id="pill-hr-spo2" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">72 / 98%</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Core Temp</span>
+                  <span id="pill-temp" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">36.7 °C</span>
+                </div>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Sleep / BP</span>
+                  <span id="pill-sleep-bp" class="font-mono text-mono-md tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">7.5h · 118/76</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Risk Score Spatial Cards (0-100) with Explainability Breakdown -->
+        <div class="spatial-stage grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+
+          <!-- Card 1: Respiratory / Infection Signal -->
+          <article id="card-resp" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="spatial-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="spatial-card-inner flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Respiratory / Infection</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Temp, SpO2 &amp; symptom fusion</p>
+                </div>
+                <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+                  <svg class="w-14 h-14 -rotate-90" viewBox="0 0 56 56">
+                    <circle cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" class="text-light-surface-container-highest dark:text-dark-surface-container-highest"></circle>
+                    <circle id="ring-resp" cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="110" class="text-light-primary dark:text-dark-primary transition-all duration-telemetry-pulse"></circle>
+                  </svg>
+                  <span id="score-resp" class="absolute font-mono text-mono-md font-bold tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">12</span>
+                </div>
+              </header>
+              <ul id="reasons-resp" class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li>Baseline vitals nominal (+0 pts)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 2: Cardiovascular Strain -->
+          <article id="card-cardio" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="spatial-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="spatial-card-inner flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Cardiovascular Strain</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">HR &amp; blood pressure load</p>
+                </div>
+                <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+                  <svg class="w-14 h-14 -rotate-90" viewBox="0 0 56 56">
+                    <circle cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" class="text-light-surface-container-highest dark:text-dark-surface-container-highest"></circle>
+                    <circle id="ring-cardio" cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="110" class="text-light-secondary dark:text-dark-secondary transition-all duration-telemetry-pulse"></circle>
+                  </svg>
+                  <span id="score-cardio" class="absolute font-mono text-mono-md font-bold tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">14</span>
+                </div>
+              </header>
+              <ul id="reasons-cardio" class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li>Resting HR 72 bpm (+0 pts)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 3: Metabolic / Fatigue Index -->
+          <article id="card-meta" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="spatial-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="spatial-card-inner flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Metabolic / Fatigue Index</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Glucose &amp; energy drift</p>
+                </div>
+                <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+                  <svg class="w-14 h-14 -rotate-90" viewBox="0 0 56 56">
+                    <circle cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" class="text-light-surface-container-highest dark:text-dark-surface-container-highest"></circle>
+                    <circle id="ring-meta" cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="110" class="text-light-primary dark:text-dark-primary transition-all duration-telemetry-pulse"></circle>
+                  </svg>
+                  <span id="score-meta" class="absolute font-mono text-mono-md font-bold tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">10</span>
+                </div>
+              </header>
+              <ul id="reasons-meta" class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li>Glucose 88 mg/dL (+0 pts)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Card 4: Recovery / Burnout Debt -->
+          <article id="card-recov" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="spatial-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="spatial-card-inner flex flex-col gap-gutter-sm">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Recovery / Burnout Debt</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Sleep deficit &amp; autonomic load</p>
+                </div>
+                <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
+                  <svg class="w-14 h-14 -rotate-90" viewBox="0 0 56 56">
+                    <circle cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" class="text-light-surface-container-highest dark:text-dark-surface-container-highest"></circle>
+                    <circle id="ring-recov" cx="28" cy="28" r="22" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="110" class="text-light-primary dark:text-dark-primary transition-all duration-telemetry-pulse"></circle>
+                  </svg>
+                  <span id="score-recov" class="absolute font-mono text-mono-md font-bold tabular-nums text-light-on-surface dark:text-dark-on-surface" data-design-text-token="mono-md">11</span>
+                </div>
+              </header>
+              <ul id="reasons-recov" class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                <li>Sleep 7.5 hrs (+0 pts)</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- What-If Sensitivity Lab -->
+        <section class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">What-If Sensitivity Lab</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Drag sliders to simulate physiological shifts and watch risk scores &amp; 3D Bio-Core respond live.</p>
+            </div>
+            <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary" data-design-text-token="label-sm">Real-Time Engine</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Heart Rate</span>
+                <span id="val-sl-hr" class="font-mono text-mono-md tabular-nums text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">72 bpm</span>
+              </div>
+              <input id="sl-hr" type="range" min="45" max="145" value="72" step="1" class="w-full h-2 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest accent-light-primary dark:accent-dark-primary cursor-pointer">
+            </label>
+
+            <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">SpO2 Saturation</span>
+                <span id="val-sl-spo2" class="font-mono text-mono-md tabular-nums text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">98 %</span>
+              </div>
+              <input id="sl-spo2" type="range" min="86" max="100" value="98" step="1" class="w-full h-2 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest accent-light-primary dark:accent-dark-primary cursor-pointer">
+            </label>
+
+            <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Body Temperature</span>
+                <span id="val-sl-temp" class="font-mono text-mono-md tabular-nums text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">36.7 °C</span>
+              </div>
+              <input id="sl-temp" type="range" min="35.5" max="40.5" value="36.7" step="0.1" class="w-full h-2 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest accent-light-primary dark:accent-dark-primary cursor-pointer">
+            </label>
+
+            <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-lg">Sleep Duration</span>
+                <span id="val-sl-sleep" class="font-mono text-mono-md tabular-nums text-light-secondary dark:text-dark-secondary" data-design-text-token="mono-md">7.5 hrs</span>
+              </div>
+              <input id="sl-sleep" type="range" min="2.0" max="10.0" value="7.5" step="0.5" class="w-full h-2 rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest accent-light-primary dark:accent-dark-primary cursor-pointer">
+            </label>
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+    <!-- Bottom Row: Saved History Trend Chart + Adaptive Diet & Workout Protocol -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+      <!-- Saved History Trend Chart (7 cols) -->
+      <article class="lg:col-span-7 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+        <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Saved Baseline History</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Persisted locally across sessions for longitudinal baseline comparison.</p>
+          </div>
+          <button id="btn-clear-history" type="button" class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm hover:text-light-error dark:hover:text-dark-error">
+            <span data-design-text-token="label-sm">Clear Log</span>
+          </button>
+        </header>
+
+        <div class="w-full rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md">
+          <svg id="history-chart" viewBox="0 0 640 160" class="w-full h-40 overflow-visible"></svg>
+        </div>
+
+        <div id="history-log-strip" class="flex flex-wrap items-center gap-gutter-xs font-mono text-mono-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span>3 baseline snapshots loaded.</span>
+        </div>
+      </article>
+
+      <!-- Adaptive Diet & Workout Protocol + .ics Calendar Generator (5 cols) -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-5 flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Adaptive Diet &amp; Workout</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Auto-tuned to current risk scores</p>
+            </div>
+            <span id="protocol-tag" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-highest dark:bg-dark-surface-container-highest text-light-primary dark:text-dark-primary font-label text-label-sm" data-design-text-token="label-sm">Performance Mode</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-xs mb-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-light-primary dark:text-dark-primary" aria-hidden="true">restaurant</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Nutrition Protocol</span>
+              </div>
+              <p id="protocol-diet" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">
+                Balanced complex carbs, lean protein (1.4g/kg), and 2.8L electrolyte hydration.
+              </p>
+            </div>
+
+            <div class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-xs mb-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-light-secondary dark:text-dark-secondary" aria-hidden="true">fitness_center</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Movement Routine</span>
+              </div>
+              <p id="protocol-workout" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">
+                45 min Zone 2–3 aerobic training + 10 min mobility cooldown.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Calendar Sync</span>
+          <button id="btn-ics-preview" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:opacity-90 active:scale-95">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">calendar_add_on</span>
+            <span data-design-text-token="label-lg">Generate .ics Schedule</span>
+          </button>
+        </footer>
+      </article>
+
+    </section>
+
+    <!-- .ics Schedule Modal -->
+    <div id="ics-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-surface-dim/80 dark:bg-dark-surface-container-lowest/80">
+      <div class="w-full max-w-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-primary p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Generated .ics Calendar File</h3>
+          <button id="btn-close-ics" type="button" aria-label="Close modal" class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant">
+            <span class="material-symbols-outlined text-body-md">close</span>
+          </button>
+        </header>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+          Ready for Google Calendar, Apple Calendar, or Outlook import.
+        </p>
+        <pre id="ics-code-output" class="p-gutter-sm rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-md text-light-primary dark:text-dark-primary overflow-x-auto max-h-60"></pre>
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <button id="btn-copy-ics" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-lg">Copy .ics Payload</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'flora_ai_history_v1';
+
+      function safeReadStorage() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return [
+          { label: 'Day -2', resp: 10, cardio: 14, meta: 8, recov: 12 },
+          { label: 'Day -1', resp: 12, cardio: 16, meta: 11, recov: 14 },
+          { label: 'Baseline', resp: 12, cardio: 14, meta: 10, recov: 11 }
+        ];
+      }
+
+      function safeWriteStorage(arr) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(arr.slice(-10)));
+        } catch (e) {}
+      }
+
+      var historyData = safeReadStorage();
+
+      // DOM References
+      var inHr = document.getElementById('in-hr');
+      var inSpo2 = document.getElementById('in-spo2');
+      var inTemp = document.getElementById('in-temp');
+      var inBp = document.getElementById('in-bp');
+      var inSleep = document.getElementById('in-sleep');
+      var inGlucose = document.getElementById('in-glucose');
+      var inSymptoms = document.getElementById('in-symptoms');
+
+      var slHr = document.getElementById('sl-hr');
+      var slSpo2 = document.getElementById('sl-spo2');
+      var slTemp = document.getElementById('sl-temp');
+      var slSleep = document.getElementById('sl-sleep');
+
+      var valSlHr = document.getElementById('val-sl-hr');
+      var valSlSpo2 = document.getElementById('val-sl-spo2');
+      var valSlTemp = document.getElementById('val-sl-temp');
+      var valSlSleep = document.getElementById('val-sl-sleep');
+
+      var currentPeakRisk = 14;
+      var currentAdaptiveTitle = 'Zone 2 Aerobic Recovery + Hydration';
+
+      function clamp(val, min, max) {
+        return Math.max(min, Math.min(max, val));
+      }
+
+      function parseBP(bpStr) {
+        var parts = String(bpStr || '120/80').split('/');
+        var sys = parseFloat(parts[0]) || 120;
+        var dia = parseFloat(parts[1]) || 80;
+        return { sys: sys, dia: dia };
+      }
+
+      function computeRiskEngine(vitals) {
+        var hr = vitals.hr;
+        var spo2 = vitals.spo2;
+        var temp = vitals.temp;
+        var bp = parseBP(vitals.bp);
+        var sleep = vitals.sleep;
+        var glucose = vitals.glucose;
+        var sym = (vitals.symptoms || '').toLowerCase();
+
+        // 1. Respiratory / Infection Signal
+        var resp = 6;
+        var respReasons = [];
+        if (temp >= 38.0) {
+          var tPts = Math.round((temp - 37.2) * 28);
+          resp += tPts;
+          respReasons.push('Temp ' + temp.toFixed(1) + ' °C -> +' + tPts + ' pts');
+        } else if (temp >= 37.4) {
+          resp += 12;
+          respReasons.push('Temp ' + temp.toFixed(1) + ' °C -> +12 pts');
+        }
+        if (spo2 < 96) {
+          var sPts = (96 - spo2) * 9;
+          resp += sPts;
+          respReasons.push('SpO2 ' + spo2 + '% -> +' + sPts + ' pts');
+        }
+        if (sym.indexOf('chills') !== -1 || sym.indexOf('cough') !== -1 || sym.indexOf('fever') !== -1) {
+          resp += 18;
+          respReasons.push('Resp/fever symptoms -> +18 pts');
+        }
+        if (respReasons.length === 0) respReasons.push('Temp & SpO2 within baseline (+0 pts)');
+        resp = clamp(resp, 4, 98);
+
+        // 2. Cardiovascular Strain
+        var cardio = 8;
+        var cardioReasons = [];
+        if (hr > 85) {
+          var hrPts = Math.round((hr - 75) * 0.9);
+          cardio += hrPts;
+          cardioReasons.push('HR ' + hr + ' bpm -> +' + hrPts + ' pts');
+        }
+        if (bp.sys > 125 || bp.dia > 82) {
+          var bpPts = Math.round(Math.max(0, bp.sys - 120) * 0.7 + Math.max(0, bp.dia - 80) * 0.8);
+          cardio += bpPts;
+          cardioReasons.push('BP ' + bp.sys + '/' + bp.dia + ' -> +' + bpPts + ' pts');
+        }
+        if (sym.indexOf('dizziness') !== -1 || sym.indexOf('palpitation') !== -1) {
+          cardio += 14;
+          cardioReasons.push('Autonomic symptom -> +14 pts');
+        }
+        if (cardioReasons.length === 0) cardioReasons.push('HR & BP within baseline (+0 pts)');
+        cardio = clamp(cardio, 5, 98);
+
+        // 3. Metabolic / Fatigue Index
+        var meta = 7;
+        var metaReasons = [];
+        if (glucose > 100) {
+          var gPts = Math.round((glucose - 95) * 1.1);
+          meta += gPts;
+          metaReasons.push('Glucose ' + glucose + ' mg/dL -> +' + gPts + ' pts');
+        } else if (glucose < 70) {
+          meta += 22;
+          metaReasons.push('Low Glucose ' + glucose + ' -> +22 pts');
+        }
+        if (sym.indexOf('fatigue') !== -1 || sym.indexOf('headache') !== -1) {
+          meta += 16;
+          metaReasons.push('Fatigue/headache -> +16 pts');
+        }
+        if (metaReasons.length === 0) metaReasons.push('Metabolic markers steady (+0 pts)');
+        meta = clamp(meta, 4, 96);
+
+        // 4. Recovery / Burnout Debt
+        var recov = 6;
+        var recovReasons = [];
+        if (sleep < 7.0) {
+          var slPts = Math.round((7.2 - sleep) * 16);
+          recov += slPts;
+          recovReasons.push('Sleep ' + sleep.toFixed(1) + 'h -> +' + slPts + ' pts');
+        }
+        if (hr > 88 && sleep < 6.0) {
+          recov += 14;
+          recovReasons.push('Elevated HR + short sleep -> +14 pts');
+        }
+        if (sym.indexOf('poor focus') !== -1 || sym.indexOf('stress') !== -1) {
+          recov += 15;
+          recovReasons.push('Cognitive strain -> +15 pts');
+        }
+        if (recovReasons.length === 0) recovReasons.push('Sleep & recovery balanced (+0 pts)');
+        recov = clamp(recov, 4, 98);
+
+        return {
+          resp: { score: resp, reasons: respReasons },
+          cardio: { score: cardio, reasons: cardioReasons },
+          meta: { score: meta, reasons: metaReasons },
+          recov: { score: recov, reasons: recovReasons },
+          peak: Math.max(resp, cardio, meta, recov)
+        };
+      }
+
+      function setRingColor(el, score) {
+        el.classList.remove('text-light-primary', 'dark:text-dark-primary', 'text-light-tertiary', 'dark:text-dark-tertiary', 'text-light-error', 'dark:text-dark-error', 'text-light-secondary', 'dark:text-dark-secondary');
+        if (score >= 65) {
+          el.classList.add('text-light-error', 'dark:text-dark-error');
+        } else if (score >= 35) {
+          el.classList.add('text-light-tertiary', 'dark:text-dark-tertiary');
+        } else {
+          el.classList.add('text-light-primary', 'dark:text-dark-primary');
+        }
+      }
+
+      function updateRing(ringId, scoreId, reasonsId, data) {
+        var ring = document.getElementById(ringId);
+        var scoreEl = document.getElementById(scoreId);
+        var listEl = document.getElementById(reasonsId);
+        var circumference = 138.2;
+        var offset = circumference - (data.score / 100) * circumference;
+        ring.style.strokeDashoffset = offset.toFixed(1);
+        setRingColor(ring, data.score);
+        scoreEl.textContent = data.score;
+        listEl.innerHTML = data.reasons.map(function (r) {
+          return '<li>• ' + r + '</li>';
+        }).join('');
+      }
+
+      function updateDashboard(fromSliders) {
+        if (fromSliders) {
+          inHr.value = slHr.value;
+          inSpo2.value = slSpo2.value;
+          inTemp.value = slTemp.value;
+          inSleep.value = slSleep.value;
+        } else {
+          slHr.value = clamp(parseFloat(inHr.value) || 72, 45, 145);
+          slSpo2.value = clamp(parseFloat(inSpo2.value) || 98, 86, 100);
+          slTemp.value = clamp(parseFloat(inTemp.value) || 36.7, 35.5, 40.5);
+          slSleep.value = clamp(parseFloat(inSleep.value) || 7.5, 2.0, 10.0);
+        }
+
+        var vitals = {
+          hr: parseFloat(inHr.value) || 72,
+          spo2: parseFloat(inSpo2.value) || 98,
+          temp: parseFloat(inTemp.value) || 36.7,
+          bp: inBp.value || '118/76',
+          sleep: parseFloat(inSleep.value) || 7.5,
+          glucose: parseFloat(inGlucose.value) || 88,
+          symptoms: inSymptoms.value || 'none'
+        };
+
+        valSlHr.textContent = vitals.hr + ' bpm';
+        valSlSpo2.textContent = vitals.spo2 + ' %';
+        valSlTemp.textContent = vitals.temp.toFixed(1) + ' °C';
+        valSlSleep.textContent = vitals.sleep.toFixed(1) + ' hrs';
+
+        document.getElementById('pill-hr-spo2').textContent = vitals.hr + ' / ' + vitals.spo2 + '%';
+        document.getElementById('pill-temp').textContent = vitals.temp.toFixed(1) + ' °C';
+        document.getElementById('pill-sleep-bp').textContent = vitals.sleep.toFixed(1) + 'h · ' + vitals.bp;
+
+        var res = computeRiskEngine(vitals);
+        currentPeakRisk = res.peak;
+
+        updateRing('ring-resp', 'score-resp', 'reasons-resp', res.resp);
+        updateRing('ring-cardio', 'score-cardio', 'reasons-cardio', res.cardio);
+        updateRing('ring-meta', 'score-meta', 'reasons-meta', res.meta);
+        updateRing('ring-recov', 'score-recov', 'reasons-recov', res.recov);
+
+        var overallEl = document.getElementById('overall-score');
+        var badgeEl = document.getElementById('overall-status-badge');
+        var summaryEl = document.getElementById('overall-summary');
+        var protocolTag = document.getElementById('protocol-tag');
+        var protocolDiet = document.getElementById('protocol-diet');
+        var protocolWorkout = document.getElementById('protocol-workout');
+
+        overallEl.textContent = res.peak;
+        setRingColor(overallEl, res.peak);
+
+        if (res.peak >= 65) {
+          badgeEl.textContent = 'Early-Warning Alert';
+          summaryEl.textContent = 'Significant deviation from baseline detected. Prioritize rest, hydration, and clinical monitoring.';
+          protocolTag.textContent = 'Recovery Lock';
+          protocolDiet.textContent = 'Warm broths, vitamin C + zinc-rich whole foods, 3.2L oral rehydration, avoid heavy glycemic spikes.';
+          protocolWorkout.textContent = 'Pause high-intensity training. Gentle 10-min breathing & full rest until temperature and HR normalize.';
+          currentAdaptiveTitle = 'Flora Recovery Lock: Hydration & Rest Protocol';
+        } else if (res.peak >= 35) {
+          badgeEl.textContent = 'Elevated Strain';
+          summaryEl.textContent = 'Moderate autonomic or metabolic load detected. Dial back training intensity and extend sleep window.';
+          protocolTag.textContent = 'Deload Mode';
+          protocolDiet.textContent = 'Anti-inflammatory omega-3s, magnesium-rich greens, complex carbs, 2.8L electrolyte water.';
+          protocolWorkout.textContent = '25 min low-impact Zone 1–2 walk or restorative yoga. Skip HIIT today.';
+          currentAdaptiveTitle = 'Flora Deload Protocol: Zone 1 Walk & Sleep Extension';
+        } else {
+          badgeEl.textContent = 'Optimal Baseline';
+          summaryEl.textContent = 'All non-invasive vitals sit within your rolling baseline. 3D Bio-Core resonance is stable.';
+          protocolTag.textContent = 'Performance Mode';
+          protocolDiet.textContent = 'Balanced complex carbs, lean protein (1.4g/kg), and 2.8L electrolyte hydration.';
+          protocolWorkout.textContent = '45 min Zone 2–3 aerobic training + 10 min mobility cooldown.';
+          currentAdaptiveTitle = 'Flora Performance Protocol: Zone 2-3 Training';
+        }
+
+        renderHistoryChart();
+        return res;
+      }
+
+      function renderHistoryChart() {
+        var svg = document.getElementById('history-chart');
+        var w = 640, h = 160, padX = 28, padY = 20;
+        var count = historyData.length;
+        if (count === 0) {
+          svg.innerHTML = '';
+          return;
+        }
+        var gridLines = [25, 50, 75].map(function (v) {
+          var y = h - padY - (v / 100) * (h - padY * 2);
+          return '<line x1="' + padX + '" y1="' + y + '" x2="' + (w - padX) + '" y2="' + y + '" stroke="#C3C6D7" stroke-dasharray="4 4" stroke-width="1" />';
+        }).join('');
+
+        function buildLine(key, strokeColor) {
+          var pts = historyData.map(function (d, i) {
+            var x = count === 1 ? w / 2 : padX + (i / (count - 1)) * (w - padX * 2);
+            var y = h - padY - (d[key] / 100) * (h - padY * 2);
+            return x.toFixed(1) + ',' + y.toFixed(1);
+          }).join(' ');
+          var dots = historyData.map(function (d, i) {
+            var x = count === 1 ? w / 2 : padX + (i / (count - 1)) * (w - padX * 2);
+            var y = h - padY - (d[key] / 100) * (h - padY * 2);
+            return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.5" fill="' + strokeColor + '" />';
+          }).join('');
+          return '<polyline fill="none" stroke="' + strokeColor + '" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="' + pts + '" />' + dots;
+        }
+
+        var labels = historyData.map(function (d, i) {
+          var x = count === 1 ? w / 2 : padX + (i / (count - 1)) * (w - padX * 2);
+          return '<text x="' + x.toFixed(1) + '" y="' + (h - 4) + '" text-anchor="middle" fill="#434655" font-size="10" font-family="Ubuntu Mono, monospace">' + d.label + '</text>';
+        }).join('');
+
+        svg.innerHTML = gridLines + buildLine('resp', '#004AC6') + buildLine('cardio', '#006780') + buildLine('recov', '#D97706') + labels;
+        document.getElementById('history-log-strip').textContent = historyData.length + ' saved snapshots · Cobalt: Resp · Cyan: Cardio · Amber: Recovery';
+      }
+
+      // Preset Buttons
+      var presets = {
+        normal: { hr: 72, spo2: 98, temp: 36.7, bp: '118/76', sleep: 7.5, glucose: 88, symptoms: 'none' },
+        fever: { hr: 102, spo2: 94, temp: 38.4, bp: '126/82', sleep: 5.0, glucose: 104, symptoms: 'headache, chills, fatigue' },
+        burnout: { hr: 94, spo2: 97, temp: 37.0, bp: '138/88', sleep: 4.0, glucose: 112, symptoms: 'dizziness, poor focus' }
+      };
+
+      document.querySelectorAll('.preset-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var p = presets[btn.getAttribute('data-preset')];
+          if (!p) return;
+          inHr.value = p.hr;
+          inSpo2.value = p.spo2;
+          inTemp.value = p.temp;
+          inBp.value = p.bp;
+          inSleep.value = p.sleep;
+          inGlucose.value = p.glucose;
+          inSymptoms.value = p.symptoms;
+          updateDashboard(false);
+        });
+      });
+
+      document.getElementById('btn-analyze').addEventListener('click', function () {
+        updateDashboard(false);
+      });
+
+      [slHr, slSpo2, slTemp, slSleep].forEach(function (sl) {
+        sl.addEventListener('input', function () {
+          updateDashboard(true);
+        });
+      });
+
+      // Raw Report Parser
+      document.getElementById('btn-parse-raw').addEventListener('click', function () {
+        var txt = document.getElementById('raw-report-input').value;
+        var mHr = txt.match(/HR\s*:\s*(\d+)/i);
+        var mSpo2 = txt.match(/SpO2\s*:\s*(\d+)/i);
+        var mTemp = txt.match(/Temp\s*:\s*([\d.]+)/i);
+        var mBp = txt.match(/BP\s*:\s*(\d+\s*\/\s*\d+)/i);
+        var mSleep = txt.match(/Sleep\s*:\s*([\d.]+)/i);
+        var mGlu = txt.match(/Glucose\s*:\s*(\d+)/i);
+        if (mHr) inHr.value = mHr[1];
+        if (mSpo2) inSpo2.value = mSpo2[1];
+        if (mTemp) inTemp.value = mTemp[1];
+        if (mBp) inBp.value = mBp[1].replace(/\s+/g, '');
+        if (mSleep) inSleep.value = mSleep[1];
+        if (mGlu) inGlucose.value = mGlu[1];
+        updateDashboard(false);
+      });
+
+      // Hardware JSON Bridge
+      document.getElementById('btn-ingest-json').addEventListener('click', function () {
+        try {
+          var pkt = JSON.parse(document.getElementById('hw-json-input').value);
+          if (pkt.hr !== undefined) inHr.value = pkt.hr;
+          if (pkt.spo2 !== undefined) inSpo2.value = pkt.spo2;
+          if (pkt.temp !== undefined) inTemp.value = pkt.temp;
+          updateDashboard(false);
+        } catch (e) {}
+      });
+
+      // Save Snapshot
+      document.getElementById('btn-save-snapshot').addEventListener('click', function () {
+        var res = updateDashboard(false);
+        var now = new Date();
+        var lbl = now.getHours() + ':' + String(now.getMinutes()).padStart(2, '0');
+        historyData.push({ label: lbl, resp: res.resp.score, cardio: res.cardio.score, meta: res.meta.score, recov: res.recov.score });
+        safeWriteStorage(historyData);
+        renderHistoryChart();
+      });
+
+      document.getElementById('btn-clear-history').addEventListener('click', function () {
+        historyData = [{ label: 'Now', resp: 12, cardio: 14, meta: 10, recov: 11 }];
+        safeWriteStorage(historyData);
+        renderHistoryChart();
+      });
+
+      // .ics Modal
+      var icsModal = document.getElementById('ics-modal');
+      var icsOut = document.getElementById('ics-code-output');
+      document.getElementById('btn-ics-preview').addEventListener('click', function () {
+        var icsText = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Flora AI//Techkriti 2027//EN',
+          'BEGIN:VEVENT',
+          'SUMMARY:' + currentAdaptiveTitle,
+          'DESCRIPTION:Flora AI Peak Risk=' + currentPeakRisk + '/100. ' + document.getElementById('protocol-diet').textContent.trim(),
+          'DTSTART:20261220T073000Z',
+          'DTEND:20261220T081500Z',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\n');
+        icsOut.textContent = icsText;
+        icsModal.hidden = false;
+      });
+      document.getElementById('btn-close-ics').addEventListener('click', function () {
+        icsModal.hidden = true;
+      });
+      document.getElementById('btn-copy-ics').addEventListener('click', function () {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(icsOut.textContent);
+        }
+        document.getElementById('btn-copy-ics').querySelector('span[data-design-text-token]').textContent = 'Copied!';
+        setTimeout(function () {
+          document.getElementById('btn-copy-ics').querySelector('span[data-design-text-token]').textContent = 'Copy .ics Payload';
+        }, 1500);
+      });
+
+      // 3D Spatial Card Tilt
+      document.querySelectorAll('.spatial-card').forEach(function (card) {
+        card.addEventListener('mousemove', function (e) {
+          var rect = card.getBoundingClientRect();
+          var x = (e.clientX - rect.left) / rect.width - 0.5;
+          var y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = 'rotateX(' + (-y * 7).toFixed(2) + 'deg) rotateY(' + (x * 7).toFixed(2) + 'deg)';
+        });
+        card.addEventListener('mouseleave', function () {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        });
+      });
+
+      // Interactive 3D Bio-Core Engine (Custom WebGL-style 3D Projection on HTML5 Canvas)
+      var canvas = document.getElementById('bio-3d-canvas');
+      var ctx = canvas.getContext('2d');
+      var rotX = 0.35;
+      var rotY = 0;
+      var dragging = false;
+      var lastX = 0, lastY = 0;
+      var tick = 0;
+
+      canvas.addEventListener('mousedown', function (e) {
+        dragging = true;
+        lastX = e.clientX;
+        lastY = e.clientY;
+      });
+      window.addEventListener('mouseup', function () { dragging = false; });
+      window.addEventListener('mousemove', function (e) {
+        if (!dragging) return;
+        rotY += (e.clientX - lastX) * 0.01;
+        rotX += (e.clientY - lastY) * 0.01;
+        lastX = e.clientX;
+        lastY = e.clientY;
+      });
+      document.getElementById('btn-reset-orbit').addEventListener('click', function () {
+        rotX = 0.35;
+        rotY = 0;
+      });
+
+      // Build 3D Fibonacci Sphere Points
+      var numPts = 72;
+      var spherePts = [];
+      var goldenAngle = Math.PI * (3 - Math.sqrt(5));
+      for (var i = 0; i < numPts; i++) {
+        var y = 1 - (i / (numPts - 1)) * 2;
+        var r = Math.sqrt(1 - y * y);
+        var theta = goldenAngle * i;
+        spherePts.push({ x: Math.cos(theta) * r, y: y, z: Math.sin(theta) * r });
+      }
+
+      function project3D(p, scale, cx, cy) {
+        var cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+        var cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+        var x1 = p.x * cosY - p.z * sinY;
+        var z1 = p.z * cosY + p.x * sinY;
+        var y2 = p.y * cosX - z1 * sinX;
+        var z2 = z1 * cosX + p.y * sinX;
+        var fov = 3.2 / (3.2 + z2);
+        return { x: cx + x1 * scale * fov, y: cy + y2 * scale * fov, z: z2, fov: fov };
+      }
+
+      function draw3DBioCore() {
+        tick += 0.02 + (currentPeakRisk / 100) * 0.035;
+        if (!dragging) rotY += 0.008 + (currentPeakRisk / 100) * 0.01;
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        var cx = canvas.width / 2;
+        var cy = canvas.height / 2;
+        var pulse = 1 + Math.sin(tick * 2.2) * (0.04 + (currentPeakRisk / 100) * 0.06);
+        var baseRadius = 74 * pulse;
+
+        var coreColor = currentPeakRisk >= 65 ? '#BA1A1A' : (currentPeakRisk >= 35 ? '#D97706' : '#004AC6');
+        var ringColor = currentPeakRisk >= 65 ? '#DE3730' : '#006780';
+
+        // Outer Orbital Telemetry Rings
+        for (var rIdx = 0; rIdx < 2; rIdx++) {
+          ctx.beginPath();
+          for (var a = 0; a <= 64; a++) {
+            var ang = (a / 64) * Math.PI * 2;
+            var tilt = rIdx === 0 ? 0.55 : -0.65;
+            var ox = Math.cos(ang) * 1.32;
+            var oy = Math.sin(ang) * Math.sin(tilt) * 1.32;
+            var oz = Math.sin(ang) * Math.cos(tilt) * 1.32;
+            var proj = project3D({ x: ox, y: oy, z: oz }, baseRadius, cx, cy);
+            if (a === 0) ctx.moveTo(proj.x, proj.y);
+            else ctx.lineTo(proj.x, proj.y);
+          }
+          ctx.strokeStyle = ringColor;
+          ctx.globalAlpha = 0.36;
+          ctx.lineWidth = 1.4;
+          ctx.stroke();
+        }
+
+        // Project Sphere Nodes
+        var projected = spherePts.map(function (p) {
+          return project3D(p, baseRadius, cx, cy);
+        });
+
+        // Connect nearby 3D mesh edges
+        ctx.strokeStyle = coreColor;
+        ctx.lineWidth = 1.0;
+        for (var i = 0; i < projected.length; i++) {
+          for (var j = i + 1; j < projected.length; j++) {
+            var dx = projected[i].x - projected[j].x;
+            var dy = projected[i].y - projected[j].y;
+            var dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 38) {
+              ctx.globalAlpha = (1 - dist / 38) * 0.45;
+              ctx.beginPath();
+              ctx.moveTo(projected[i].x, projected[i].y);
+              ctx.lineTo(projected[j].x, projected[j].y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        // Draw Depth-Sorted 3D Nodes
+        projected.sort(function (a, b) { return b.z - a.z; });
+        projected.forEach(function (pt) {
+          ctx.globalAlpha = clamp((1.2 - pt.z) * 0.65, 0.15, 0.95);
+          ctx.fillStyle = pt.z < 0 ? coreColor : ringColor;
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, 2.2 * pt.fov, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(draw3DBioCore);
+      }
+
+      // Initialize
+      updateDashboard(false);
+      draw3DBioCore();
+    })();
+  </script>
+
+
+</body></html>
